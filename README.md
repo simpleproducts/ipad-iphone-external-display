@@ -1,7 +1,7 @@
 # Which iPads and iPhones extend to an external display, and which only mirror
 
 One CSV: every iPad released since 2018 and every iPhone with USB-C, one row per model line, with what each one does
-with a monitor or TV. Checked against Apple's own pages on **26 November 2026** (iPadOS 27, iOS 27).
+with a monitor or TV. Checked against Apple's own pages on **29 November 2026** (iPadOS 27, iOS 27).
 
 - **The table, readable:** https://screencommand.app/ipad-iphone-external-display
   (also in [Japanese](https://screencommand.app/ja/ipad-iphone-external-display) and
@@ -22,7 +22,7 @@ with a monitor or TV. Checked against Apple's own pages on **26 November 2026** 
 | `best_wired_output` | The highest resolution and refresh Apple states for an external display (over USB-C, or through Apple's Lightning Digital AV Adapter on Lightning iPads); "none" where the port carries no video |
 | `hdmi_2_0_adapter_output` | What a USB-C to HDMI 2.0 adapter gets, from Apple's USB-C display articles |
 | `extended_display` | `yes` if the model is on Apple's iPadOS 27 list of iPads that support extended displays; otherwise `no` (it mirrors) |
-| `stage_manager_on_external_display` | `yes` where Stage Manager can put app windows on the external display (the same models); iPhone has no Stage Manager |
+| `stage_manager_on_external_display` | `yes` for the models on both of Apple's iPadOS 27 lists, models that support Stage Manager and models that support extended displays. The iPad mini (A20 Pro) is on the extended-display list only: it extends without Stage Manager. iPhone has no Stage Manager |
 | `with_a_display` | `extends or mirrors`, or `mirrors only` |
 | `newest_os` | The newest iPadOS or iOS the model runs |
 | `model_numbers` | Apple's A-numbers, space-separated |
@@ -33,7 +33,8 @@ with a monitor or TV. Checked against Apple's own pages on **26 November 2026** 
 
 Every value comes from Apple: each model's Tech Specs page (linked in its row), Apple's pages that identify
 [iPad](https://support.apple.com/en-us/108043) and [iPhone](https://support.apple.com/en-us/108044) models, the
-iPadOS 27 list of [models that support extended displays](https://support.apple.com/guide/ipad/aside/ipad3de50547/27.0/ipados/27.0),
+iPadOS 27 lists of [models that support extended displays](https://support.apple.com/guide/ipad/aside/ipad3de50547/27.0/ipados/27.0)
+and [models that support Stage Manager](https://support.apple.com/guide/ipad/aside/ipad7a0645dd/27.0/ipados/27.0),
 and Apple's USB-C display articles for [iPad](https://support.apple.com/en-us/108894) and
 [iPhone](https://support.apple.com/en-us/105099). No rumours, no leaks, no unreleased models.
 
@@ -47,6 +48,9 @@ with the Apple page that shows it.
 
 ## Changelog
 
+- **2026-11-29:** Stage Manager on a display: the iPad mini (A20 Pro) is now `no`. It extends, on Apple's iPadOS 27
+  list of models that support extended displays, but Apple's list of models that support Stage Manager doesn't include
+  it. Every other row checked again, unchanged.
 - **2026-11-26:** Added the iPad mini (A20 Pro), 2026: it extends, at up to 4K 60Hz, the first iPad without an M-series
   chip on Apple's extended-display list. Added the iPad Pro (M5)'s 5K 120Hz mode. Every other row checked again,
   unchanged. First publication.
