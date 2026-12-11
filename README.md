@@ -1,13 +1,15 @@
 # Which iPads and iPhones extend to an external display, and which only mirror
 
-One CSV: every iPad released since 2018 and every iPhone with USB-C, one row per model line, with what each one does
-with a monitor or TV. Checked against Apple's own pages on **29 November 2026** (iPadOS 27, iOS 27).
+One CSV: every iPad released since 2018 and every iPhone with USB-C, one row per model line (<!-- rows -->33<!-- /rows --> rows), with what
+each one does with a monitor or TV. Checked against Apple's own pages on **<!-- checked -->29 November 2026<!-- /checked -->** (iPadOS 27, iOS 27).
 
 - **The table, readable:** https://screencommand.app/ipad-iphone-external-display
-  (also in [Japanese](https://screencommand.app/ja/ipad-iphone-external-display) and
-  [Traditional Chinese](https://screencommand.app/zh-Hant/ipad-iphone-external-display))
+  (also in [Japanese](https://screencommand.app/ja/ipad-iphone-external-display),
+  [Traditional Chinese](https://screencommand.app/zh-Hant/ipad-iphone-external-display) and
+  [Korean](https://screencommand.app/ko/ipad-iphone-external-display))
 - **The file:** [`ipad-iphone-external-display.csv`](ipad-iphone-external-display.csv) (UTF-8, comma-separated, one
-  header row), the same file as https://screencommand.app/ipad-iphone-external-display.csv
+  header row), the same file as https://screencommand.app/ipad-iphone-external-display.csv. A workflow copies it from
+  there once a month when it has changed.
 
 ## Columns
 
@@ -48,6 +50,8 @@ with the Apple page that shows it.
 
 ## Changelog
 
+- **2026-12-11:** The CSV now follows the site: a workflow copies it from screencommand.app once a month when it has
+  changed (the commit history lists each change).
 - **2026-11-29:** Stage Manager on a display: the iPad mini (A20 Pro) is now `no`. It extends, on Apple's iPadOS 27
   list of models that support extended displays, but Apple's list of models that support Stage Manager doesn't include
   it. Every other row checked again, unchanged.
