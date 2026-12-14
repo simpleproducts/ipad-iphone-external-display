@@ -1,0 +1,26 @@
+# Citation metadata (https://citation-file-format.github.io). When the monthly sync changes the CSV, it sets
+# `version` to the newest `checked` date in the file and `date-released` to the day of the sync.
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below. The CC BY 4.0 licence asks you to credit \"ScreenCommand (screencommand.app)\" and link https://screencommand.app/ipad-iphone-external-display."
+type: dataset
+title: "Which iPads and iPhones extend to an external display, and which only mirror"
+abstract: "Which iPads and iPhones extend to an external display and which only mirror: every iPad released since 2018 and every iPhone with USB-C, one row per model line, with port, USB speed, the best wired output Apple states, what a USB-C to HDMI 2.0 adapter gets, extended-display and Stage Manager support, newest OS, model numbers and the Apple Tech Specs pages behind each row. Every value comes from Apple's own pages. CSV, UTF-8, one header row; the same file as https://screencommand.app/ipad-iphone-external-display.csv."
+authors:
+  - name: "Simple Products"
+    website: "https://simpleproducts.studio"
+version: "2026-11-29"
+date-released: "2026-11-29"
+license: CC-BY-4.0
+url: "https://screencommand.app/ipad-iphone-external-display"
+repository-code: "https://github.com/simpleproducts/ipad-iphone-external-display"
+keywords:
+  - "iPad"
+  - "iPhone"
+  - "external display"
+  - "Stage Manager"
+  - "USB-C"
+  - "Thunderbolt"
+  - "HDMI"
+  - "screen mirroring"
+  - "iPadOS"
+  - "Apple"

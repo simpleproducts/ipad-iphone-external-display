@@ -1,0 +1,32 @@
+{
+  "title": "Which iPads and iPhones extend to an external display, and which only mirror",
+  "upload_type": "dataset",
+  "description": "<p>Which iPads and iPhones extend to an external display and which only mirror: every iPad released since 2018 and every iPhone with USB-C, one row per model line, with port, USB speed, the best wired output Apple states, what a USB-C to HDMI 2.0 adapter gets, extended-display and Stage Manager support, newest OS, model numbers and the Apple Tech Specs pages behind each row. Every value comes from Apple's own pages. CSV, UTF-8, one header row; the same file as https://screencommand.app/ipad-iphone-external-display.csv.</p><p>The readable tables and how the data was collected: <a href=\"https://screencommand.app/ipad-iphone-external-display\">https://screencommand.app/ipad-iphone-external-display</a>. The columns are described in README.md.</p>",
+  "creators": [
+    {
+      "name": "Simple Products"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "iPad",
+    "iPhone",
+    "external display",
+    "Stage Manager",
+    "USB-C",
+    "Thunderbolt",
+    "HDMI",
+    "screen mirroring",
+    "iPadOS",
+    "Apple"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://screencommand.app/ipad-iphone-external-display",
+      "relation": "isDocumentedBy"
+    }
+  ],
+  "notes": "Under CC BY 4.0, credit \"ScreenCommand (screencommand.app)\" and link https://screencommand.app/ipad-iphone-external-display."
+}
