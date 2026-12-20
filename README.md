@@ -10,6 +10,9 @@ each one does with a monitor or TV. Checked against Apple's own pages on **<!-- 
 - **The file:** [`ipad-iphone-external-display.csv`](ipad-iphone-external-display.csv) (UTF-8, comma-separated, one
   header row), the same file as https://screencommand.app/ipad-iphone-external-display.csv. A workflow copies it from
   there once a month when it has changed.
+- **Also on:** [Hugging Face](https://huggingface.co/datasets/SimpleProductsStudio/ipad-iphone-external-display) and
+  [Kaggle](https://www.kaggle.com/datasets/simpleproductsllc/ipad-and-iphone-external-display-support), copies uploaded on 20 December 2026. The
+  site and this repository have the latest rows.
 
 ## Columns
 
@@ -50,6 +53,7 @@ with the Apple page that shows it.
 
 ## Changelog
 
+- **2026-12-20:** Copies on Hugging Face and Kaggle (linked above).
 - **2026-12-11:** The CSV now follows the site: a workflow copies it from screencommand.app once a month when it has
   changed (the commit history lists each change).
 - **2026-11-29:** Stage Manager on a display: the iPad mini (A20 Pro) is now `no`. It extends, on Apple's iPadOS 27
